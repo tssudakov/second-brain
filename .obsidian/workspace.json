@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "02af88369be7685f",
+    "type": "split",
+    "children": [
+      {
+        "id": "8e12c34b895e7bcd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a2b1fa82587d5476",
+            "type": "leaf",
+            "state": {
+              "type": "personal-development-plan-view",
+              "state": {},
+              "icon": "graduation-cap",
+              "title": "План развития"
+            }
+          },
+          {
+            "id": "607b7b7c155e574e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PersonalDevelopmentPlan/Прокопец_А._-_Конкурентное_программирование_на_Scala.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Прокопец_А._-_Конкурентное_программирование_на_Scala"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "250c202370006c37",
+    "type": "split",
+    "children": [
+      {
+        "id": "0711f60e3e9496f2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9cb44a0d5fe37bd5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "44b3e30f7705083d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "48d3d0b7d9d313d2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2e4bd67f8922c838",
+    "type": "split",
+    "children": [
+      {
+        "id": "10ce3cc74d1d2424",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5cbc12f7056ae149",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "PersonalDevelopmentPlan/Прокопец_А._-_Конкурентное_программирование_на_Scala.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Прокопец_А._-_Конкурентное_программирование_на_Scala"
+            }
+          },
+          {
+            "id": "4a9c0e517ab54eb9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "PersonalDevelopmentPlan/Прокопец_А._-_Конкурентное_программирование_на_Scala.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Прокопец_А._-_Конкурентное_программирование_на_Scala"
+            }
+          },
+          {
+            "id": "671a09c2af99267f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "c866a1653de68ea2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "1e13a8b602f3e1a0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "PersonalDevelopmentPlan/Прокопец_А._-_Конкурентное_программирование_на_Scala.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Прокопец_А._-_Конкурентное_программирование_на_Scala"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "personal-development-plan:План развития": false
+    }
+  },
+  "active": "607b7b7c155e574e",
+  "lastOpenFiles": [
+    "PersonalDevelopmentPlan/Прокопец_А._-_Конкурентное_программирование_на_Scala.md",
+    "PersonalDevelopmentPlan/Periodic/Periodic.md",
+    "PersonalDevelopmentPlan/Periodic/completed_tasks.json",
+    "PersonalDevelopmentPlan/Periodic",
+    "PersonalDevelopmentPlan/Математика_для_взрослых.md",
+    "PersonalDevelopmentPlan/Sources/course.md",
+    "PersonalDevelopmentPlan/Sources",
+    "PersonalDevelopmentPlan/Sources/book.md",
+    "PersonalDevelopmentPlan/Sources/Математика для взрослых (школьная программа).md",
+    "PersonalDevelopmentPlan",
+    "PersonalDevelopmentPlan/Sources/video.md",
+    "Без названия.base",
+    "Без названия 1.base",
+    "Добро пожаловать.md"
+  ]
+}
